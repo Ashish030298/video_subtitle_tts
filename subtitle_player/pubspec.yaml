@@ -1,0 +1,43 @@
+name: subtitle_player
+description: "Video player with subtitle text-to-speech functionality"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0-145.0.dev
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Video playback
+  video_player: ^2.8.2
+  chewie: ^1.7.4
+
+  # Audio playback for TTS
+  just_audio: ^0.9.36
+
+  # HTTP client
+  dio: ^5.4.0
+
+  # File picker
+  file_picker: ^6.1.1
+
+  # State management
+  provider: ^6.1.1
+
+  # Path utilities
+  path: ^1.8.3
+  path_provider: ^2.1.2
+
+  # Windows TTS
+  flutter_tts: ^3.8.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
